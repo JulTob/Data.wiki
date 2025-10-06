@@ -1,4 +1,3 @@
-### 🧭 Science Data Wiki: Core Outline from "Tema 1 – Introducción a la Visualización de Datos"
 
 #### **1. What is Data Visualization?**
 
