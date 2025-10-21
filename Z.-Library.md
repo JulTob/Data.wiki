@@ -3,3 +3,4 @@ Low Level Programming
 
 - https://en.wikibooks.org/wiki/Ada_Programming
 
+- https://learnxbyexample.com/ada/enums/
