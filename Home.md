@@ -6,30 +6,19 @@ width = 400>](https://youtu.be/A5w-dEgIU1M)
 
 # Book Structure
 ```
-Reality
-   │
-   ▼
-Outcome ω ∈ Ω
-   │
-   │ observation / measurement
-   ▼
-X : Ω → 𝒳
-        │
-        └── 𝒳 = alphabet / Type
-             {yes,no}
-             {⚀,⚁,⚂,⚃,⚄,⚅}
-             ℝ
-             words
-             ...
-   │
-   ▼
-pX(x)
-   │
-   ├───────────── rarity
-   ▼
-I(x) = -log₂ pX(x)
-   │
-   │ expected value
-   ▼
-H(X) = E[I(X)]
+Ω             What could happen
+│
+X             What we choose to observe
+│
+𝒳             In what alphabet/type we can observe it
+│
+p(x)          What we expected
+│
+I(x)          What this observation tells us
+│
+H(X)          How informative the process is
+│
+Data          Repeated observations
+│
+Statistics    Learning structure from those observations
 ```
