@@ -1,6 +1,4 @@
----
-Finite and Infinite Sample Spaces
----
+
 
 ## 🏵 Some worlds can be counted, others only approached
 
