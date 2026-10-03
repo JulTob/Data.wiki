@@ -8,7 +8,8 @@
 Legend: 
 - 🔰 Start here 
 - 🏵️ Important Insight
-- ⚙️ Technical
+- ⚙️ Technical and applications
+- 💻 Some Code
 - ⚜️ Advanced Topics
 
 ### **Start**
@@ -111,27 +112,27 @@ Legend:
 - *09.3 Convolution* (planned)
 - *09.4 Frequency* (planned)
 
-**10 · f_θ — Modelling and linear algebra**
+### **10 · f_θ — Modelling and linear algebra**
 
 - *10.1 🔰 Vectors and Matrices* (planned)
 - *10.2 Mathematical Modelling* (planned)
 
-**11 · min L(θ) — Optimisation**
+### **11 · min L(θ) — Optimisation**
 
 - *11.1 🔰 Derivatives* (planned)
 - *11.2 Convex Optimisation* (planned)
 
-**12 · Learning from data**
+### **12 · Learning from data**
 
 - *12.1 Supervised Learning* (planned)
 - [12.2 Data in Language Models](https://github.com/JulTob/Data/wiki/0.LM.-Data-in-Language-Models)
 
-**13 · Cause, design, capstone**
+### **13 · Cause, design, capstone**
 
 - *13.1 Cause and Effect* (planned)
 - *13.2 Capstone Guide* (planned)
 
-**Appendix**
+### **Appendix**
 
 - [Z.1 Library](https://github.com/JulTob/Data/wiki/Z.-Library)
 - [Z.2 Authoring: Figures in the Wiki (ES)](https://github.com/JulTob/Data/wiki/3.1-Visualization-Tools)
