@@ -19,6 +19,9 @@ Legend:
 
 - [00.1 What Is Data?](https://github.com/JulTob/Data/wiki/0.-Data)
 - *00.2 Three Models of Reality* (planned)
+  - 00.2.1 The Linguistic
+  - 00.2.2 The Symbolic
+  - 00.3.3 The Mathematical
 - [00.3 Maps and Reality](https://github.com/JulTob/Data/wiki/%3F-Maps-and-Reality)
 - [00.4 Aside: Hossack, data as structure](https://github.com/JulTob/Data/wiki/0.H.-Hossack:-The-Ontological-Foundation-of-Data)
 - [00.5 Aside: Chomsky, data as evidence](https://github.com/JulTob/Data/wiki/L.-Language's-Concept-of-Data)
