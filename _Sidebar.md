@@ -16,7 +16,7 @@ Legend:
 
 - [Home](https://github.com/JulTob/Data/wiki)
 
-### **00 · Orientation**
+### [**00 🔰 Models of Reality**](https://github.com/JulTob/Data/wiki/00.-Models-of-Reality)
 
 - [00.1 What Is Data?](https://github.com/JulTob/Data/wiki/0.-Data)
 - *00.2 Three Models of Reality* (planned)
