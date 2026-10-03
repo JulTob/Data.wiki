@@ -14,7 +14,6 @@ Legend:
 ### **Start**
 
 - [Home](https://github.com/JulTob/Data/wiki)
-- *Learning Path* (planned)
 
 ### **00 · Orientation**
 
