@@ -11,12 +11,12 @@ Legend:
 - ⚙️ Technical
 - ⚜️ Advanced Topics
 
-**Start**
+### **Start**
 
 - [Home](https://github.com/JulTob/Data/wiki)
 - *Learning Path* (planned)
 
-**00 · Orientation**
+### **00 · Orientation**
 
 - [00.1 What Is Data?](https://github.com/JulTob/Data/wiki/0.-Data)
 - *00.2 Three Models of Reality* (planned)
@@ -24,7 +24,7 @@ Legend:
 - [00.4 Aside: Hossack, data as structure](https://github.com/JulTob/Data/wiki/0.H.-Hossack:-The-Ontological-Foundation-of-Data)
 - [00.5 Aside: Chomsky, data as evidence](https://github.com/JulTob/Data/wiki/L.-Language's-Concept-of-Data)
 
-**01 · Ω — What could happen**
+### **01 · Ω — What could happen**
 
 - *01.1 🔰 Sets and Logic* (planned)
 - [01.2 Sample Space](https://github.com/JulTob/Data/wiki/%3F-Sample-Space)
@@ -32,7 +32,7 @@ Legend:
 - [01.4 Outcomes and Events](https://github.com/JulTob/Data/wiki/%3F-Outcomes-and-Events)
 - [01.5 Finite and Infinite Sample Spaces](https://github.com/JulTob/Data/wiki/%3F-Finite-and-Infinite-Sample-Spaces)
 
-**02 · X, 𝒳 — What we observe, in what alphabet**
+### **02 · X, 𝒳 — What we observe**
 
 - *02.1 🔰 Functions* (planned)
 - [02.2 Types Are Alphabets](https://github.com/JulTob/Data/wiki/0.4-Data-Types)
@@ -40,7 +40,7 @@ Legend:
 - [02.4 Measurement Scales](https://github.com/JulTob/Data/wiki/0.1-Measurement-Scales-&-Variable-Types)
 - [02.5 Numerics](https://github.com/JulTob/Data/wiki/0.5-Numerics)
 
-**03 · p(x) — What we expected**
+### **03 · p(x) — What we expected**
 
 - *03.1 🔰 Fractions and Proportions* (planned)
 - [03.2 Randomness vs Uncertainty](https://github.com/JulTob/Data/wiki/1.1.-Uncertainty)
@@ -51,14 +51,14 @@ Legend:
 - [03.7 Discrete Uniform (ES)](https://github.com/JulTob/Data/wiki/1.2.3.-Variable-Uniforme)
 - [03.8 🧗 Kolmogorov: Ω, 𝒜, ℙ](https://github.com/JulTob/Data/wiki/%3F-Kolmogorov:-%CE%A9,-%F0%9D%92%9C,-%E2%84%99)
 
-**04 · I(x), H(X) — What an observation tells us**
+### **04 · I(x), H(X) — What an observation tells us**
 
 - *04.1 🔰 Powers and Logarithms* (planned)
 - [04.2 Rarity](https://github.com/JulTob/Data/wiki/0.6-Rarity)
 - [04.3 Information Theory (Shannon)](https://github.com/JulTob/Data/wiki/0.7.-Information-Theory-%28Shannon%29)
 - [04.4 Entropy: Three Views](https://github.com/JulTob/Data/wiki/A.-Entropy)
 
-**05 · Data — Repeated observations**
+### **05 · Data — What is consistent**
 
 - *05.1 🔰 Sums and Averages* (planned)
 - [05.2 Data, Measured](https://github.com/JulTob/Data/wiki/0.3-Data,-Measured)
@@ -69,7 +69,7 @@ Legend:
 - [05.7 Visualization](https://github.com/JulTob/Data/wiki/3.-Visualization-&-Understanding-of-Data)
 - [05.8 Plots](https://github.com/JulTob/Data/wiki/3.3.-Plots)
 
-**06 · Statistics — Learning structure**
+### **06 · Statistics — What we can learn.**
 
 - [06.1 What Is Statistics?](https://github.com/JulTob/Data/wiki/2.-Statistics)
 - *06.2 🔰 Curves and Area* (planned)
@@ -87,7 +87,7 @@ Legend:
 - [06.8 Statistical Modeling](https://github.com/JulTob/Data/wiki/2.%3F-Statistical-Modeling)
 - [06.9 Statistical Methods](https://github.com/JulTob/Data/wiki/2.%3F-Statistical-Methods)
 
-**07 · Storing & querying data**
+### **07 · Databases - How to store data**
 
 - [07.1 Data Storage: Databases (stub)](https://github.com/JulTob/Data/wiki/4.-Data-Sorage:-Databases)
 - [07.2 ER Diagrams](https://github.com/JulTob/Data/wiki/3.2-ER-Diagrams)
@@ -96,13 +96,13 @@ Legend:
 - *07.5 Formal Languages and Regular Expressions* (planned)
 - *07.6 Reproducibility* (planned)
 
-**08 · μ(x) — Fuzzy sets and numbers**
+**08 · μ(x) — Fuzzy - When data is flexible**
 
 - *08.1 Fuzzy Logic* (planned)
 - *08.2 Fuzzy Numbers* (planned)
 - *08.3 Possibility vs Probability* (planned)
 
-**09 · x(t) — Signals and systems**
+**09 · x(t) — Signals and systems - Where patterns live**
 
 - [09.1 Signals (stub)](https://github.com/JulTob/Data/wiki/6.-Signals)
 - *09.2 Sampling and Aliasing* (planned)
